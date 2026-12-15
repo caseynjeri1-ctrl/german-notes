@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>German Notes A1–B1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🇩🇪 German Notes (A1 → B1)</h1>
+      <button id="themeToggle" title="Toggle dark mode">🌙</button>
+    </header>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="🔍 Search notes..." />
+      <div class="tabs">
+        <button class="tab active" data-level="ALL">All</button>
+        <button class="tab" data-level="A1">A1</button>
+        <button class="tab" data-level="A2">A2</button>
+        <button class="tab" data-level="B1">B1</button>
+      </div>
+    </div>
+
+    <div id="notes"></div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
